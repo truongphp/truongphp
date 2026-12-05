@@ -1,21 +1,5 @@
 {
   "deals": {
-    "https://aeonmall-haiphong-lechan.com.vn/khuyen-mai/calvin-klein-black-friday-sale-up-to-50-2/": 1795280599,
-    "https://aeonmall-haiphong-lechan.com.vn/khuyen-mai/lareboss-dai-tiec-black-friday-uu-dai-cham-dinh/": 1795280599,
-    "https://aeonmall-haiphong-lechan.com.vn/khuyen-mai/san-kelloff-black-friday-dai-tiec-mua-sam-uu-dai-ngap-tran/": 1795280599,
-    "https://aeonmall-haiphong-lechan.com.vn/khuyen-mai/black-friday-lemino-aeon-mall-hai-phong-le-chan-giam-den-60-dong-gia-tu-199k/": 1795280599,
-    "https://sharewareonsale.com/s/assault-force-idle-rpg": 1795280599,
-    "https://sharewareonsale.com/s/hw-terramaster-mk-iii-hybrid": 1795280599,
-    "https://sharewareonsale.com/s/army-shooter-last-signal": 1795280599,
-    "https://www.ozbargain.com.au/node/984699": 1795280599,
-    "https://www.ozbargain.com.au/node/984694": 1795280599,
-    "https://www.ozbargain.com.au/node/984692": 1795280599,
-    "https://www.ozbargain.com.au/node/984671": 1795280599,
-    "https://www.giveawayoftheday.com/100-realistic-sky-photo-overlays/": 1795280599,
-    "https://slickdeals.net/f/20324001-prime-members-acemagic-mini-gaming-pc-windows-11-pro-ryzen-7-7735hs-24gb-ram-512gb-ssd-and-radeon-680m-426-29-ac?utm_source=rss&utm_content=fp&utm_medium=RSS2": 1795280599,
-    "https://slickdeals.net/f/20361159-prime-kreg-pocket-hole-jig-k4-woodworking-jig-durable-convenient-64-99-free-s-h-at-amazon?utm_source=rss&utm_content=fp&utm_medium=RSS2": 1795280599,
-    "https://slickdeals.net/f/20337321-shutterfly-custom-hardcover-photobooks-up-to-111-pages-various-sizes-from-9-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2": 1795280599,
-    "https://store.epicgames.com/en-US/p/terrascape-2b12b1": 1795280599,
     "https://www.ozbargain.com.au/node/984775": 1795333279,
     "https://www.ozbargain.com.au/node/984770": 1795333279,
     "https://www.ozbargain.com.au/node/984767": 1795333279,
@@ -288,7 +272,17 @@
     "https://www.ozbargain.com.au/node/987516": 1796460138,
     "https://slickdeals.net/f/20466501-plano-angled-tackle-storage-system-w-three-3560-stowaway-boxes-23-98-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2": 1796460138,
     "https://slickdeals.net/f/20476098-jansport-main-campus-32l-backpack-w-15-laptop-sleeve-various-colors-20-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2": 1796460138,
-    "https://slickdeals.net/f/20469234-on-men-s-cloudsurfer-max-running-shoes-sienna-dew-83-97-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2": 1796460138
+    "https://slickdeals.net/f/20469234-on-men-s-cloudsurfer-max-running-shoes-sienna-dew-83-97-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2": 1796460138,
+    "https://sharewareonsale.com/s/smart-flashlight-torch-sos": 1796495695,
+    "https://sharewareonsale.com/s/dadam18-pro-mars-command": 1796495695,
+    "https://sharewareonsale.com/s/spotlight-linking": 1796495695,
+    "https://slickdeals.net/f/20465439-panda-express-dec-5-free-crochet-kit-w-plate-purchase-in-store?utm_source=rss&utm_content=fp&utm_medium=RSS2": 1796495695,
+    "https://slickdeals.net/f/20472702-woot-apple-ipad-magic-keyboard-cases-extra-20-off-deals?utm_source=rss&utm_content=fp&utm_medium=RSS2": 1796495695,
+    "https://slickdeals.net/f/20480727-sns-ac-71-98-or-65-98-6-pk-2-2-lb-lavazza-medium-roast-whole-bean-coffee-super-crema-at-amazon?utm_source=rss&utm_content=fp&utm_medium=RSS2": 1796495695,
+    "https://www.ozbargain.com.au/node/987468": 1796495695,
+    "https://www.ozbargain.com.au/node/987584": 1796495695,
+    "https://www.ozbargain.com.au/node/987576": 1796495695,
+    "https://www.ozbargain.com.au/node/987574": 1796495695
   },
   "messages": [
     {
@@ -326,6 +320,14 @@
     {
       "message_id": 150,
       "sent_at": 1796460138
+    },
+    {
+      "message_id": 151,
+      "sent_at": 1796495695
+    },
+    {
+      "message_id": 152,
+      "sent_at": 1796495695
     }
   ]
 }
