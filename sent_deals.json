@@ -1,15 +1,5 @@
 {
   "deals": {
-    "https://www.ozbargain.com.au/node/985236": 1795516656,
-    "https://www.ozbargain.com.au/node/985235": 1795516656,
-    "https://www.ozbargain.com.au/node/985219": 1795516656,
-    "https://www.giveawayoftheday.com/tipard-dvd-creator-5-3-32/": 1795516656,
-    "https://www.ozbargain.com.au/node/985259": 1795516656,
-    "https://www.ozbargain.com.au/node/985255": 1795516656,
-    "https://www.ozbargain.com.au/node/985252": 1795516656,
-    "https://slickdeals.net/f/20382213-20v-porter-cable-3-diameter-brushless-cut-off-tool-bare-tool-41-99-free-store-pick-up-or-free-delivery-on-79?utm_source=rss&utm_content=fp&utm_medium=RSS2": 1795516656,
-    "https://slickdeals.net/f/20376540-the-polar-express-4k-ultra-hd-blu-ray-9-99-walmart-com?utm_source=rss&utm_content=fp&utm_medium=RSS2": 1795516656,
-    "https://slickdeals.net/f/20378328-fandango-black-friday-offer-40-off-1-yr-fandango-fanclub-annual-membership-59-40-valid-thru-11-28?utm_source=rss&utm_content=fp&utm_medium=RSS2": 1795516656,
     "https://sharewareonsale.com/s/zombie-war-last-signal": 1795598862,
     "https://sharewareonsale.com/s/onion-watchface-x-mas-2024": 1795598862,
     "https://sharewareonsale.com/s/ml2u-163-watch-face": 1795598862,
@@ -293,13 +283,19 @@
     "https://www.ozbargain.com.au/node/987855": 1796686233,
     "https://slickdeals.net/f/20490774-under-armour-men-s-velocity-2-0-1-4-zip-13-98-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2": 1796686233,
     "https://slickdeals.net/f/20491395-firebat-f1-ryzen-5-pro-7640hs-mini-pc-with-24gb-ram-and-512gb-ssd-374-80-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2": 1796686233,
-    "https://slickdeals.net/f/20493387-sns-ac-23-97-or-19-98-4-pk-philips-norelco-oneblade-360-replacement-blades-at-amazon-5-99-each?utm_source=rss&utm_content=fp&utm_medium=RSS2": 1796686233
+    "https://slickdeals.net/f/20493387-sns-ac-23-97-or-19-98-4-pk-philips-norelco-oneblade-360-replacement-blades-at-amazon-5-99-each?utm_source=rss&utm_content=fp&utm_medium=RSS2": 1796686233,
+    "https://www.ozbargain.com.au/node/988005": 1796729608,
+    "https://www.ozbargain.com.au/node/988004": 1796729608,
+    "https://www.ozbargain.com.au/node/988003": 1796729608,
+    "https://www.giveawayoftheday.com/coolmuster-pdf-to-word-converter-2-3-3-3/": 1796729608,
+    "https://www.ozbargain.com.au/node/987980": 1796729608,
+    "https://www.ozbargain.com.au/node/987956": 1796729608,
+    "https://www.ozbargain.com.au/node/987942": 1796729608,
+    "https://slickdeals.net/f/20491284-flashforge-creator-5-pro-4-toolhead-3d-printer-with-heated-chamber-545-3-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2": 1796729608,
+    "https://slickdeals.net/f/20494656-ryobi-one-hp-18v-brushless-cordless-compact-router-tool-only-79-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2": 1796729608,
+    "https://slickdeals.net/f/20495961-new-woot-customers-5-hoodies-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2": 1796729608
   },
   "messages": [
-    {
-      "message_id": 161,
-      "sent_at": 1796545672
-    },
     {
       "message_id": 168,
       "sent_at": 1796581638
@@ -323,6 +319,14 @@
     {
       "message_id": 173,
       "sent_at": 1796686233
+    },
+    {
+      "message_id": 174,
+      "sent_at": 1796729608
+    },
+    {
+      "message_id": 175,
+      "sent_at": 1796729608
     }
   ]
 }
