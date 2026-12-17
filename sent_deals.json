@@ -1,22 +1,5 @@
 {
   "deals": {
-    "https://sharewareonsale.com/s/digital-watch-face-d38": 1796249945,
-    "https://sharewareonsale.com/s/private-transcriber-offline": 1796249945,
-    "https://sharewareonsale.com/s/eagle-dg1-watch-face": 1796249945,
-    "https://one.google.com/about/explore/for-daily-tasks/": 1796249945,
-    "https://appsumo.com/products/kingsumo/": 1796249945,
-    "https://appsumo.com/products/kingsumo/#reviews": 1796249945,
-    "https://dealmirror.com/product/foxreach/": 1796249945,
-    "https://dealmirror.com/product/justdocz/": 1796249945,
-    "https://www.giveawayoftheday.com/coolmuster-pdf-to-jpg-converter-2-5-3/": 1796249945,
-    "https://www.ozbargain.com.au/node/987093": 1796249945,
-    "https://www.ozbargain.com.au/node/987092": 1796249945,
-    "https://www.ozbargain.com.au/node/987091": 1796249945,
-    "https://www.ozbargain.com.au/node/987098": 1796249945,
-    "https://www.ozbargain.com.au/node/987058": 1796249945,
-    "https://slickdeals.net/f/20460891-belkin-2-in-1-magsafe-wireless-charging-dock-15w-charcoal-34-99-free-store-pickup-at-best-buy?utm_source=rss&utm_content=fp&utm_medium=RSS2": 1796249945,
-    "https://slickdeals.net/f/20459361-97-99-technics-premium-hi-fi-true-wireless-bluetooth-earbuds-w-anc-at-amazon?utm_source=rss&utm_content=fp&utm_medium=RSS2": 1796249945,
-    "https://slickdeals.net/f/20460636-sns-ac-7-02-or-5-85-12-pk-14-ct-trident-sugar-free-gum-cinnamon-at-amazon?utm_source=rss&utm_content=fp&utm_medium=RSS2": 1796249945,
     "https://www.circlek.com.vn/vi/specials-offers/khuyen-mai-dac-biet-thang-12-2026-2-2-2-2-2-2-2-2-2-2-2-2-2/": 1796348414,
     "https://porkbun.com/tld/inc": 1796348414,
     "https://sharewareonsale.com/s/glasswise-water-reminder": 1796348414,
@@ -254,17 +237,23 @@
     "https://www.giveawayoftheday.com/360-total-security/": 1797422473,
     "https://slickdeals.net/f/20532093-yeti-tundra-45-rotomolded-hard-cooler-pace-purple-blue-211-25-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2": 1797422473,
     "https://slickdeals.net/f/20540664-12-99-sonic-frontiers-playstation-5-at-bestbuy?utm_source=rss&utm_content=fp&utm_medium=RSS2": 1797422473,
-    "https://slickdeals.net/f/20540190-30-count-rayovac-fusion-aaa-alkaline-batteries-6-87-0-23-each-w-s-s-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2": 1797422473
+    "https://slickdeals.net/f/20540190-30-count-rayovac-fusion-aaa-alkaline-batteries-6-87-0-23-each-w-s-s-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2": 1797422473,
+    "https://porkbun.com/tld/work": 1797490212,
+    "https://bundlehunt.com/deal/motion-desktop-2": 1797490212,
+    "https://sharewareonsale.com/s/solar-performance-exocon": 1797490212,
+    "https://sharewareonsale.com/s/holimax-holiday-calendar": 1797490212,
+    "https://sharewareonsale.com/s/mute-that-thing": 1797490212,
+    "https://www.ozbargain.com.au/node/989368": 1797490212,
+    "https://www.ozbargain.com.au/node/989366": 1797490212,
+    "https://www.ozbargain.com.au/node/989364": 1797490212,
+    "https://www.ozbargain.com.au/node/989363": 1797490212,
+    "https://www.ozbargain.com.au/node/989350": 1797490212,
+    "https://www.ozbargain.com.au/node/989344": 1797490212,
+    "https://slickdeals.net/f/20544333-7-pc-ridgid-1-25-car-cleaning-accessory-kit-for-ridgid-wet-dry-vacs-30-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2": 1797490212,
+    "https://slickdeals.net/f/20545902-nintendo-the-legend-of-zelda-ocarina-of-time-switch-2-59-97-free-shipping-w-walmart-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2": 1797490212,
+    "https://slickdeals.net/f/20540388-carhartt-crossbody-zip-bag-black-or-carhartt-brown-19-79-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2": 1797490212
   },
   "messages": [
-    {
-      "message_id": 254,
-      "sent_at": 1797260974
-    },
-    {
-      "message_id": 255,
-      "sent_at": 1797260974
-    },
     {
       "message_id": 258,
       "sent_at": 1797364673
@@ -292,6 +281,14 @@
     {
       "message_id": 265,
       "sent_at": 1797422473
+    },
+    {
+      "message_id": 266,
+      "sent_at": 1797490212
+    },
+    {
+      "message_id": 267,
+      "sent_at": 1797490212
     }
   ]
 }
