@@ -1,23 +1,5 @@
 {
   "deals": {
-    "https://www.circlek.com.vn/vi/specials-offers/khuyen-mai-dac-biet-thang-12-2026-2-2-2-2-2-2-2-2-2-2-2-2-2/": 1796348414,
-    "https://porkbun.com/tld/inc": 1796348414,
-    "https://sharewareonsale.com/s/glasswise-water-reminder": 1796348414,
-    "https://sharewareonsale.com/s/apixos-apex": 1796348414,
-    "https://sharewareonsale.com/s/apixos-santa": 1796348414,
-    "https://www.ozbargain.com.au/node/987340": 1796348414,
-    "https://www.ozbargain.com.au/node/987338": 1796348414,
-    "https://www.ozbargain.com.au/node/987334": 1796348414,
-    "https://www.giveawayoftheday.com/anyvibe-3-0-0/": 1796348414,
-    "https://store.epicgames.com/en-US/p/strange-antiquities-e37660": 1796348414,
-    "https://slickdeals.net/f/20469861-costco-members-via-uber-eats-savings-on-costco-delivery-orders-20-off-100-up-to-60-off?utm_source=rss&utm_content=fp&utm_medium=RSS2": 1796348414,
-    "https://slickdeals.net/f/20469960-sns-ac-11-76-3-4-pk-60-ct-kleenex-ultra-soft-facial-tissues-3-92-each-at-amazon?utm_source=rss&utm_content=fp&utm_medium=RSS2": 1796348414,
-    "https://slickdeals.net/f/20456865-flexible-race-track-for-hot-wheels-cars-only-black-amp-red-color-12?utm_source=rss&utm_content=fp&utm_medium=RSS2": 1796348414,
-    "https://www.ozbargain.com.au/node/987319": 1796348414,
-    "https://www.ozbargain.com.au/node/987314": 1796348414,
-    "https://www.ozbargain.com.au/node/987292": 1796348414,
-    "https://education.github.com/experiences/intro_to_copilot": 1796348414,
-    "https://education.github.com/experiences/intro_to_github": 1796348414,
     "https://aeonmall-haiphong-lechan.com.vn/khuyen-mai/%f0%9f%94%a5-mega-sale-deal-cuc-chat-gia-cuc-hoi-%f0%9f%94%a5/": 1796409444,
     "https://aeonmall-haiphong-lechan.com.vn/khuyen-mai/%f0%9f%94%a5uu-dai-cuoi-mua-giam-50-nhieu-san-pham/": 1796409444,
     "https://aeonmall-haiphong-lechan.com.vn/khuyen-mai/sieu-sale-cuoi-nam-uu-dai-den-60-cung-gintell/": 1796409444,
@@ -270,17 +252,12 @@
     "https://slickdeals.net/f/20545284-9-97-fs-hd-stanley-wood-chisel-set-3-piece-at-home-depot?utm_source=rss&utm_content=fp&utm_medium=RSS2": 1797523989,
     "https://slickdeals.net/f/20548353-tonies-toniebox-2-screen-free-audio-player-bundle-w-ms-rachel-tonie-65-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2": 1797523989,
     "https://slickdeals.net/f/20516208-3-5-keemake-japanese-high-carbon-stainless-steel-paring-knife-12-40-more?utm_source=rss&utm_content=fp&utm_medium=RSS2": 1797523989,
-    "https://store.epicgames.com/en-US/p/my-time-at-sandrock": 1797523989
+    "https://store.epicgames.com/en-US/p/my-time-at-sandrock": 1797523989,
+    "https://slickdeals.net/f/20546481-24-pack-8-oz-v8-energy-drinks-orange-pineapple-or-peach-mango-orange-pineapple-variety-pack-11-35-0-47-each-w-s-s-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2": 1797574032,
+    "https://slickdeals.net/f/20549748-adidas-men-s-x-plr-path-shoes-size-10-12-core-black-22-40-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2": 1797574032,
+    "https://slickdeals.net/f/20540640-28-count-duracell-optimum-aa-batteries-w-power-boost-18-39-free-s-h-w-prime?utm_source=rss&utm_content=fp&utm_medium=RSS2": 1797574032
   },
   "messages": [
-    {
-      "message_id": 258,
-      "sent_at": 1797364673
-    },
-    {
-      "message_id": 259,
-      "sent_at": 1797364673
-    },
     {
       "message_id": 261,
       "sent_at": 1797422473
@@ -320,6 +297,10 @@
     {
       "message_id": 270,
       "sent_at": 1797523989
+    },
+    {
+      "message_id": 271,
+      "sent_at": 1797574032
     }
   ]
 }
