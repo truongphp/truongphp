@@ -1,22 +1,5 @@
 {
   "deals": {
-    "https://aeonmall-haiphong-lechan.com.vn/khuyen-mai/%f0%9f%94%a5-mega-sale-deal-cuc-chat-gia-cuc-hoi-%f0%9f%94%a5/": 1796409444,
-    "https://aeonmall-haiphong-lechan.com.vn/khuyen-mai/%f0%9f%94%a5uu-dai-cuoi-mua-giam-50-nhieu-san-pham/": 1796409444,
-    "https://aeonmall-haiphong-lechan.com.vn/khuyen-mai/sieu-sale-cuoi-nam-uu-dai-den-60-cung-gintell/": 1796409444,
-    "https://sharewareonsale.com/s/365fun-arrow-puzzle": 1796409444,
-    "https://sharewareonsale.com/s/365fun-tapclear3d": 1796409444,
-    "https://sharewareonsale.com/s/electric-war": 1796409444,
-    "https://www.giveawayoftheday.com/voice-silence-remover/": 1796409444,
-    "https://www.ozbargain.com.au/node/987450": 1796409444,
-    "https://www.ozbargain.com.au/node/987448": 1796409444,
-    "https://www.ozbargain.com.au/node/987447": 1796409444,
-    "https://www.ozbargain.com.au/node/987406": 1796409444,
-    "https://www.ozbargain.com.au/node/987376": 1796409444,
-    "https://www.ozbargain.com.au/node/987360": 1796409444,
-    "https://slickdeals.net/f/20286363-g-gradual-men-s-long-sleeve-upf-50-dry-fit-running-tee-various-9-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2": 1796409444,
-    "https://slickdeals.net/f/20473398-15-99-124-piece-lego-harry-potter-deathly-hallows-hagrid-harry-s-privet-drive-escape-76459-2026-at-amazon?utm_source=rss&utm_content=fp&utm_medium=RSS2": 1796409444,
-    "https://slickdeals.net/f/20469504-new-select-walmart-accounts-the-legend-of-zelda-ocarina-of-time-2026-nintendo-switch-2-physical-filler-59-00?utm_source=rss&utm_content=fp&utm_medium=RSS2": 1796409444,
-    "https://dealmirror.com/product/leadsagent/": 1796409444,
     "https://www.giveawayoftheday.com/desktop-extender-1d/": 1796460138,
     "https://www.ozbargain.com.au/node/987544": 1796460138,
     "https://www.ozbargain.com.au/node/987539": 1796460138,
@@ -272,17 +255,18 @@
     "https://slickdeals.net/f/20537298-longbay-men-s-memory-foam-indoor-slippers-various-10?utm_source=rss&utm_content=fp&utm_medium=RSS2": 1797609694,
     "https://slickdeals.net/f/20552343-10-pack-3-5-oz-nutter-butter-king-size-peanut-butter-sandwich-cookies-6-60-0-66-each-w-s-s-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2": 1797609694,
     "https://education.github.com/experiences/intro_to_copilot": 1797609694,
-    "https://education.github.com/experiences/intro_to_github": 1797609694
+    "https://education.github.com/experiences/intro_to_github": 1797609694,
+    "https://www.ozbargain.com.au/node/989621": 1797659607,
+    "https://www.ozbargain.com.au/node/989620": 1797659607,
+    "https://www.ozbargain.com.au/node/989615": 1797659607,
+    "https://www.ozbargain.com.au/node/989600": 1797659607,
+    "https://www.ozbargain.com.au/node/989567": 1797659607,
+    "https://www.ozbargain.com.au/node/989566": 1797659607,
+    "https://slickdeals.net/f/20476695-20-bar-fanttik-cafein-11-portable-espresso-maker-135s-rapid-heating-and-usb-c-99-99-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2": 1797659607,
+    "https://slickdeals.net/f/20556687-lowe-s-has-a-variety-of-rtic-stainless-steel-cups-on-sale-7-99?utm_source=rss&utm_content=fp&utm_medium=RSS2": 1797659607,
+    "https://slickdeals.net/f/20536653-talix-x6-ultra-open-ear-clip-on-bluetooth-5-4-earbuds-w-26h-playtime-2-colors-10-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2": 1797659607
   },
   "messages": [
-    {
-      "message_id": 266,
-      "sent_at": 1797490212
-    },
-    {
-      "message_id": 267,
-      "sent_at": 1797490212
-    },
     {
       "message_id": 268,
       "sent_at": 1797523989
@@ -310,6 +294,14 @@
     {
       "message_id": 274,
       "sent_at": 1797609694
+    },
+    {
+      "message_id": 275,
+      "sent_at": 1797659607
+    },
+    {
+      "message_id": 276,
+      "sent_at": 1797659607
     }
   ]
 }
