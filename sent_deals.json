@@ -1,15 +1,5 @@
 {
   "deals": {
-    "https://www.ozbargain.com.au/node/988005": 1796729608,
-    "https://www.ozbargain.com.au/node/988004": 1796729608,
-    "https://www.ozbargain.com.au/node/988003": 1796729608,
-    "https://www.giveawayoftheday.com/coolmuster-pdf-to-word-converter-2-3-3-3/": 1796729608,
-    "https://www.ozbargain.com.au/node/987980": 1796729608,
-    "https://www.ozbargain.com.au/node/987956": 1796729608,
-    "https://www.ozbargain.com.au/node/987942": 1796729608,
-    "https://slickdeals.net/f/20491284-flashforge-creator-5-pro-4-toolhead-3d-printer-with-heated-chamber-545-3-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2": 1796729608,
-    "https://slickdeals.net/f/20494656-ryobi-one-hp-18v-brushless-cordless-compact-router-tool-only-79-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2": 1796729608,
-    "https://slickdeals.net/f/20495961-new-woot-customers-5-hoodies-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2": 1796729608,
     "https://sharewareonsale.com/s/lunara-period-tracker": 1796818529,
     "https://sharewareonsale.com/s/medsure": 1796818529,
     "https://sharewareonsale.com/s/rv-road-trip-chaos": 1796818529,
@@ -265,17 +255,22 @@
     "https://www.ozbargain.com.au/node/989990": 1797923712,
     "https://slickdeals.net/f/20564853-195-count-all-free-clear-fabric-softener-dryer-sheets-for-sensitive-skin-5-52-w-s-s-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2": 1797923712,
     "https://slickdeals.net/f/20568744-nike-men-s-revolution-8-road-running-shoes-medium-ash-total-orange-off-noir-black-42-73-5-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2": 1797923712,
-    "https://slickdeals.net/f/20568147-costco-members-bose-quietcomfort-sc-2nd-gen-180-00-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2": 1797923712
+    "https://slickdeals.net/f/20568147-costco-members-bose-quietcomfort-sc-2nd-gen-180-00-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2": 1797923712,
+    "https://sharewareonsale.com/s/ysr094-orbit-watch-face": 1797960105,
+    "https://sharewareonsale.com/s/classic-luxury-watch-face": 1797960105,
+    "https://sharewareonsale.com/s/ysr097-arc-shift-watch-face": 1797960105,
+    "https://www.giveawayoftheday.com/unhackme-19-0/": 1797960105,
+    "https://www.giveawayoftheday.com/christmas-2026-giveaway-party/": 1797960105,
+    "https://www.ozbargain.com.au/node/990076": 1797960105,
+    "https://www.ozbargain.com.au/node/990075": 1797960105,
+    "https://www.ozbargain.com.au/node/990073": 1797960105,
+    "https://www.ozbargain.com.au/node/990056": 1797960105,
+    "https://slickdeals.net/f/20535960-dazzle-bright-864-led-christmas-meteor-shower-lights-outdoor-24-tubes-11-99?utm_source=rss&utm_content=fp&utm_medium=RSS2": 1797960105,
+    "https://slickdeals.net/f/20536788-minthouz-3-in-1-usb-c-to-dual-hdmi-multiport-adapter-w-100w-pd-charging-4k-60hz-10-79-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2": 1797960105,
+    "https://slickdeals.net/f/20536833-minthouz-men-s-women-s-rechargeable-heated-gloves-w-dual-batteries-black-2-sizes-26-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2": 1797960105,
+    "https://store.epicgames.com/en-US/p/dungeon-clawler-e9f16f": 1797960105
   },
   "messages": [
-    {
-      "message_id": 285,
-      "sent_at": 1797780637
-    },
-    {
-      "message_id": 286,
-      "sent_at": 1797780637
-    },
     {
       "message_id": 287,
       "sent_at": 1797835478
@@ -295,6 +290,14 @@
     {
       "message_id": 291,
       "sent_at": 1797923712
+    },
+    {
+      "message_id": 292,
+      "sent_at": 1797960105
+    },
+    {
+      "message_id": 293,
+      "sent_at": 1797960105
     }
   ]
 }
