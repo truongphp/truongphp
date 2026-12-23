@@ -1,17 +1,5 @@
 {
   "deals": {
-    "https://sharewareonsale.com/s/lunara-period-tracker": 1796818529,
-    "https://sharewareonsale.com/s/medsure": 1796818529,
-    "https://sharewareonsale.com/s/rv-road-trip-chaos": 1796818529,
-    "https://www.ozbargain.com.au/node/988206": 1796818529,
-    "https://www.ozbargain.com.au/node/988204": 1796818529,
-    "https://www.ozbargain.com.au/node/988202": 1796818529,
-    "https://www.giveawayoftheday.com/explorerfocus-2/": 1796818529,
-    "https://www.ozbargain.com.au/node/988196": 1796818529,
-    "https://www.ozbargain.com.au/node/988185": 1796818529,
-    "https://slickdeals.net/f/20501100-13-6-apple-macbook-air-laptop-2026-m5-10-core-chip-16gb-ram-512gb-ssd-998-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2": 1796818529,
-    "https://slickdeals.net/f/20501202-mlb-boys-jerseys-cardinals-4-76-orioles-4-87-royals-5-41-more-free-shipping-w-walmart-or-35?utm_source=rss&utm_content=fp&utm_medium=RSS2": 1796818529,
-    "https://slickdeals.net/f/20495556-copyleaf-women-s-high-waisted-leggings-w-pockets-various-8-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2": 1796818529,
     "https://sharewareonsale.com/s/fight-clock-boxing-hiit-timer": 1796914738,
     "https://sharewareonsale.com/s/slice-it": 1796914738,
     "https://sharewareonsale.com/s/math-riddles-math-me": 1796914738,
@@ -277,7 +265,19 @@
     "https://www.ozbargain.com.au/node/990133": 1798008625,
     "https://slickdeals.net/f/20576217-6-wm-cash-lego-city-fries-food-truck-60488-216-pcs-15-95-walmart?utm_source=rss&utm_content=fp&utm_medium=RSS2": 1798008625,
     "https://slickdeals.net/f/20574396-garmin-instinct-3-solar-50mm-rugged-gps-smartwatch-249-99-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2": 1798008625,
-    "https://slickdeals.net/f/20555382-duratech-20v-4-1-2-brushless-angle-grinder-kit-w-4-0ah-battery-charger-40-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2": 1798008625
+    "https://slickdeals.net/f/20555382-duratech-20v-4-1-2-brushless-angle-grinder-kit-w-4-0ah-battery-charger-40-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2": 1798008625,
+    "https://sharewareonsale.com/s/polar-express": 1798045146,
+    "https://sharewareonsale.com/s/christmas-carousel": 1798045146,
+    "https://sharewareonsale.com/s/pixelgt": 1798045146,
+    "https://www.ozbargain.com.au/node/990183": 1798045146,
+    "https://www.ozbargain.com.au/node/990181": 1798045146,
+    "https://www.ozbargain.com.au/node/990178": 1798045146,
+    "https://www.giveawayoftheday.com/copyshelf/": 1798045146,
+    "https://www.giveawayoftheday.com/ashampoo-color-8/": 1798045146,
+    "https://slickdeals.net/f/20564703-bulova-marine-star-automatic-sapphire-crystal-blue-dial-men-s-watch-item-no-98b466-305?utm_source=rss&utm_content=fp&utm_medium=RSS2": 1798045146,
+    "https://slickdeals.net/f/20565189-gain-rinse-laundry-odor-remover-original-36-7-fl-oz-3-99?utm_source=rss&utm_content=fp&utm_medium=RSS2": 1798045146,
+    "https://slickdeals.net/f/20566488-anker-100w-3-port-gan-usb-c-charger-various-colors-45-99?utm_source=rss&utm_content=fp&utm_medium=RSS2": 1798045146,
+    "https://store.epicgames.com/en-US/p/fortune-seller-218103": 1798045146
   },
   "messages": [
     {
@@ -311,6 +311,14 @@
     {
       "message_id": 295,
       "sent_at": 1798008625
+    },
+    {
+      "message_id": 296,
+      "sent_at": 1798045146
+    },
+    {
+      "message_id": 297,
+      "sent_at": 1798045146
     }
   ]
 }
