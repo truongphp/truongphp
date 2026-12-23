@@ -268,13 +268,18 @@
     "https://slickdeals.net/f/20535960-dazzle-bright-864-led-christmas-meteor-shower-lights-outdoor-24-tubes-11-99?utm_source=rss&utm_content=fp&utm_medium=RSS2": 1797960105,
     "https://slickdeals.net/f/20536788-minthouz-3-in-1-usb-c-to-dual-hdmi-multiport-adapter-w-100w-pd-charging-4k-60hz-10-79-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2": 1797960105,
     "https://slickdeals.net/f/20536833-minthouz-men-s-women-s-rechargeable-heated-gloves-w-dual-batteries-black-2-sizes-26-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2": 1797960105,
-    "https://store.epicgames.com/en-US/p/dungeon-clawler-e9f16f": 1797960105
+    "https://store.epicgames.com/en-US/p/dungeon-clawler-e9f16f": 1797960105,
+    "https://www.ozbargain.com.au/node/990149": 1798008625,
+    "https://www.ozbargain.com.au/node/990148": 1798008625,
+    "https://www.ozbargain.com.au/node/990147": 1798008625,
+    "https://www.ozbargain.com.au/node/990145": 1798008625,
+    "https://www.ozbargain.com.au/node/990144": 1798008625,
+    "https://www.ozbargain.com.au/node/990133": 1798008625,
+    "https://slickdeals.net/f/20576217-6-wm-cash-lego-city-fries-food-truck-60488-216-pcs-15-95-walmart?utm_source=rss&utm_content=fp&utm_medium=RSS2": 1798008625,
+    "https://slickdeals.net/f/20574396-garmin-instinct-3-solar-50mm-rugged-gps-smartwatch-249-99-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2": 1798008625,
+    "https://slickdeals.net/f/20555382-duratech-20v-4-1-2-brushless-angle-grinder-kit-w-4-0ah-battery-charger-40-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2": 1798008625
   },
   "messages": [
-    {
-      "message_id": 287,
-      "sent_at": 1797835478
-    },
     {
       "message_id": 288,
       "sent_at": 1797881937
@@ -298,6 +303,14 @@
     {
       "message_id": 293,
       "sent_at": 1797960105
+    },
+    {
+      "message_id": 294,
+      "sent_at": 1798008625
+    },
+    {
+      "message_id": 295,
+      "sent_at": 1798008625
     }
   ]
 }
