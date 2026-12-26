@@ -292,17 +292,17 @@
     "https://slickdeals.net/f/20586381-hp-omnibook-x-flip-2-in-1-2026-16-fhd-oled-touch-ryzen-ai-9-465-32gb-lpddr5-512gb-ssd-1049-99?utm_source=rss&utm_content=fp&utm_medium=RSS2": 1798217967,
     "https://slickdeals.net/f/20587020-649-99-lenovo-yoga-7i-2-in-1-16-2k-touchscreen-laptop-intel-core-ultra-5-226v-16gb-ram-512gb-ssd-backlit-keyoard-copilot-pc-luna-grey?utm_source=rss&utm_content=fp&utm_medium=RSS2": 1798217967,
     "https://www.giveawayoftheday.com/christmas-elf-3-6/": 1798217967,
-    "https://store.epicgames.com/en-US/p/deathloop": 1798217967
+    "https://store.epicgames.com/en-US/p/deathloop": 1798217967,
+    "https://www.ozbargain.com.au/node/990623": 1798268142,
+    "https://www.ozbargain.com.au/node/990622": 1798268142,
+    "https://www.ozbargain.com.au/node/990621": 1798268142,
+    "https://www.ozbargain.com.au/node/990542": 1798268142,
+    "https://www.stacksocial.com/sales/babbel-language-learning-lifetime-subscription-all-languages": 1798268142,
+    "https://slickdeals.net/f/20589753-8-count-3-75-oz-dove-men-care-3-in-1-bar-soap-fresh-6-48-w-s-s-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2": 1798268142,
+    "https://slickdeals.net/f/20589315-asus-v16-16-2k-gaming-laptop-amd-ryzen-7-155-with-nvidia-geforce-rtx-5050-16gb-memory-512gb-ssd-black-999-99?utm_source=rss&utm_content=fp&utm_medium=RSS2": 1798268142,
+    "https://slickdeals.net/f/20587572-ac-39-90-27l-the-north-face-vault-everyday-laptop-backpack-at-amazon?utm_source=rss&utm_content=fp&utm_medium=RSS2": 1798268142
   },
   "messages": [
-    {
-      "message_id": 298,
-      "sent_at": 1798095477
-    },
-    {
-      "message_id": 299,
-      "sent_at": 1798095477
-    },
     {
       "message_id": 300,
       "sent_at": 1798131539
@@ -326,6 +326,14 @@
     {
       "message_id": 305,
       "sent_at": 1798217967
+    },
+    {
+      "message_id": 306,
+      "sent_at": 1798268142
+    },
+    {
+      "message_id": 307,
+      "sent_at": 1798268142
     }
   ]
 }
