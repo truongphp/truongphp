@@ -1,16 +1,5 @@
 {
   "deals": {
-    "https://cuuvanlong.com/buffet-cuu-van-long-premium-cap-nhat-chuong-trinh-thanh-vien-uu-dai-doi-diem-va-dieu-khoan-moi/": 1797170596,
-    "https://www.giveawayoftheday.com/phototheca-2026/": 1797170596,
-    "https://slickdeals.net/f/20521596-milwaukee-fastback-6-in-1-folding-utility-knife-2-pack-20?utm_source=rss&utm_content=fp&utm_medium=RSS2": 1797170596,
-    "https://slickdeals.net/f/20489883-ugreen-uno-qi2-15w-2-in-1-foldable-wireless-charging-stand-32-39-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2": 1797170596,
-    "https://slickdeals.net/f/20524023-quilted-northern-ultra-plush-toilet-paper-24-mega-rolls-96-regular-rolls-15-48-with-s-s-amazon?utm_source=rss&utm_content=fp&utm_medium=RSS2": 1797170596,
-    "https://www.ozbargain.com.au/node/988767": 1797170596,
-    "https://www.ozbargain.com.au/node/988763": 1797170596,
-    "https://www.ozbargain.com.au/node/988760": 1797170596,
-    "https://www.ozbargain.com.au/node/988748": 1797170596,
-    "https://www.ozbargain.com.au/node/988738": 1797170596,
-    "https://www.ozbargain.com.au/node/988663": 1797170596,
     "https://sharewareonsale.com/s/zombie-rampa-rail-shooter": 1797260974,
     "https://sharewareonsale.com/s/onerogue": 1797260974,
     "https://sharewareonsale.com/s/magma-core-lava-watch-face": 1797260974,
@@ -307,21 +296,21 @@
     "https://slickdeals.net/f/20583366-8-98-lowe-s-utilitech-indoor-100-ft-integrated-led-multicolor-tape-light?utm_source=rss&utm_content=fp&utm_medium=RSS2": 1798354086,
     "https://www.ozbargain.com.au/node/990746": 1798354086,
     "https://www.ozbargain.com.au/node/990714": 1798354086,
-    "https://www.ozbargain.com.au/node/990709": 1798354086
+    "https://www.ozbargain.com.au/node/990709": 1798354086,
+    "https://sharewareonsale.com/s/segment-88-lcd-watch-face": 1798389995,
+    "https://sharewareonsale.com/s/santa-animated-watch-face-2": 1798389995,
+    "https://sharewareonsale.com/s/dirt-land-excavator-simulator": 1798389995,
+    "https://www.giveawayoftheday.com/turbo-play-3-1014/": 1798389995,
+    "https://www.ozbargain.com.au/node/990810": 1798389995,
+    "https://www.ozbargain.com.au/node/990808": 1798389995,
+    "https://www.ozbargain.com.au/node/990800": 1798389995,
+    "https://www.ozbargain.com.au/node/990783": 1798389995,
+    "https://store.epicgames.com/en-US/p/monument-valley-3-e8f642": 1798389995,
+    "https://slickdeals.net/f/20547972-prime-members-wolfbox-50a-j1772-hardwired-level-2-ev-charger-w-nema-14-50-plug-249-40-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2": 1798389995,
+    "https://slickdeals.net/f/20594373-47-count-cascade-free-clear-dishwasher-pods-lemon-essence-8-52-w-coupon-s-s?utm_source=rss&utm_content=fp&utm_medium=RSS2": 1798389995,
+    "https://slickdeals.net/f/20593281-hyper-tough-8-piece-heavy-duty-t-handle-hex-key-set-23-74-free-shipping-w-walmart-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2": 1798389995
   },
   "messages": [
-    {
-      "message_id": 303,
-      "sent_at": 1798217967
-    },
-    {
-      "message_id": 304,
-      "sent_at": 1798217967
-    },
-    {
-      "message_id": 305,
-      "sent_at": 1798217967
-    },
     {
       "message_id": 306,
       "sent_at": 1798268142
@@ -349,6 +338,14 @@
     {
       "message_id": 316,
       "sent_at": 1798354086
+    },
+    {
+      "message_id": 317,
+      "sent_at": 1798389995
+    },
+    {
+      "message_id": 318,
+      "sent_at": 1798389995
     }
   ]
 }
