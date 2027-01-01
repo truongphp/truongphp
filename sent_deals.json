@@ -1,22 +1,5 @@
 {
   "deals": {
-    "https://cuuvanlong.com/buffet-cuu-van-long-302-cau-giay-chinh-thuc-tro-lai-2/": 1797609694,
-    "https://www.circlek.com.vn/vi/specials-offers/khuyen-mai-dac-biet-thang-12-2026-2-2-2-2-2-2-2-2-2-2-2-2-2/": 1797609694,
-    "https://porkbun.com/tld/inc": 1797609694,
-    "https://www.ozbargain.com.au/node/989562": 1797609694,
-    "https://www.ozbargain.com.au/node/989561": 1797609694,
-    "https://www.ozbargain.com.au/node/989560": 1797609694,
-    "https://www.giveawayoftheday.com/coolmuster-pdf-creator-pro-2-7-3-2/": 1797609694,
-    "https://sharewareonsale.com/s/skeleton-mechanical-watch-face": 1797609694,
-    "https://sharewareonsale.com/s/paint-monster": 1797609694,
-    "https://sharewareonsale.com/s/365fun-ski-challenge": 1797609694,
-    "https://store.epicgames.com/en-US/p/plateup-a99631": 1797609694,
-    "https://www.ozbargain.com.au/node/989542": 1797609694,
-    "https://slickdeals.net/f/20536686-3-4-oz-neutrogena-ultra-gentle-daily-face-moisturizer-fragrance-free-4-01-w-s-s-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2": 1797609694,
-    "https://slickdeals.net/f/20537298-longbay-men-s-memory-foam-indoor-slippers-various-10?utm_source=rss&utm_content=fp&utm_medium=RSS2": 1797609694,
-    "https://slickdeals.net/f/20552343-10-pack-3-5-oz-nutter-butter-king-size-peanut-butter-sandwich-cookies-6-60-0-66-each-w-s-s-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2": 1797609694,
-    "https://education.github.com/experiences/intro_to_copilot": 1797609694,
-    "https://education.github.com/experiences/intro_to_github": 1797609694,
     "https://www.ozbargain.com.au/node/989621": 1797659607,
     "https://www.ozbargain.com.au/node/989620": 1797659607,
     "https://www.ozbargain.com.au/node/989615": 1797659607,
@@ -337,17 +320,19 @@
     "https://www.ozbargain.com.au/node/991251": 1798789766,
     "https://slickdeals.net/f/20605851-4-pack-12-oz-s-well-tempered-glass-nesting-prep-bowl-set-vintage-pastels-or-black-15-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2": 1798789766,
     "https://slickdeals.net/f/20614512-flashforge-creator-5-pro-3d-printer-517-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2": 1798789766,
-    "https://slickdeals.net/f/20613039-gyroor-g13-all-terrain-hoverboard-w-bluetooth-led-lights-blue-or-pink-63-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2": 1798789766
+    "https://slickdeals.net/f/20613039-gyroor-g13-all-terrain-hoverboard-w-bluetooth-led-lights-blue-or-pink-63-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2": 1798789766,
+    "https://sharewareonsale.com/s/dock-3d-icon-pack": 1798825975,
+    "https://sharewareonsale.com/s/sinfonia-icon-pack": 1798825975,
+    "https://sharewareonsale.com/s/yoursudoku-over-10000-sudoku": 1798825975,
+    "https://www.ozbargain.com.au/node/991332": 1798825975,
+    "https://www.ozbargain.com.au/node/991330": 1798825975,
+    "https://www.ozbargain.com.au/node/991329": 1798825975,
+    "https://www.giveawayoftheday.com/ht-work-focus-26-10-31/": 1798825975,
+    "https://slickdeals.net/f/20606142-bulova-men-s-marine-star-series-c-chronograph-watch-one-size-two-tone-rose-gold-blue-dial-279-99?utm_source=rss&utm_content=fp&utm_medium=RSS2": 1798825975,
+    "https://slickdeals.net/f/20611755-13-99-10-menards-rebate-estwing-21-oz-fiberglass-sure-strike-framing-hammer?utm_source=rss&utm_content=fp&utm_medium=RSS2": 1798825975,
+    "https://slickdeals.net/f/20612346-tozo-ha1-70h-over-ear-bluetooth-5-4-wireless-headphones-black-14-99?utm_source=rss&utm_content=fp&utm_medium=RSS2": 1798825975
   },
   "messages": [
-    {
-      "message_id": 338,
-      "sent_at": 1798652705
-    },
-    {
-      "message_id": 339,
-      "sent_at": 1798652705
-    },
     {
       "message_id": 341,
       "sent_at": 1798702648
@@ -387,6 +372,14 @@
     {
       "message_id": 355,
       "sent_at": 1798789766
+    },
+    {
+      "message_id": 359,
+      "sent_at": 1798825975
+    },
+    {
+      "message_id": 360,
+      "sent_at": 1798825975
     }
   ]
 }
