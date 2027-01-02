@@ -1,14 +1,5 @@
 {
   "deals": {
-    "https://www.ozbargain.com.au/node/989621": 1797659607,
-    "https://www.ozbargain.com.au/node/989620": 1797659607,
-    "https://www.ozbargain.com.au/node/989615": 1797659607,
-    "https://www.ozbargain.com.au/node/989600": 1797659607,
-    "https://www.ozbargain.com.au/node/989567": 1797659607,
-    "https://www.ozbargain.com.au/node/989566": 1797659607,
-    "https://slickdeals.net/f/20476695-20-bar-fanttik-cafein-11-portable-espresso-maker-135s-rapid-heating-and-usb-c-99-99-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2": 1797659607,
-    "https://slickdeals.net/f/20556687-lowe-s-has-a-variety-of-rtic-stainless-steel-cups-on-sale-7-99?utm_source=rss&utm_content=fp&utm_medium=RSS2": 1797659607,
-    "https://slickdeals.net/f/20536653-talix-x6-ultra-open-ear-clip-on-bluetooth-5-4-earbuds-w-26h-playtime-2-colors-10-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2": 1797659607,
     "https://dealmirror.com/product/leadsagent/": 1797693543,
     "https://sharewareonsale.com/s/analog-m4-watch-face": 1797693543,
     "https://sharewareonsale.com/s/long-jelly-chain": 1797693543,
@@ -330,25 +321,20 @@
     "https://www.giveawayoftheday.com/ht-work-focus-26-10-31/": 1798825975,
     "https://slickdeals.net/f/20606142-bulova-men-s-marine-star-series-c-chronograph-watch-one-size-two-tone-rose-gold-blue-dial-279-99?utm_source=rss&utm_content=fp&utm_medium=RSS2": 1798825975,
     "https://slickdeals.net/f/20611755-13-99-10-menards-rebate-estwing-21-oz-fiberglass-sure-strike-framing-hammer?utm_source=rss&utm_content=fp&utm_medium=RSS2": 1798825975,
-    "https://slickdeals.net/f/20612346-tozo-ha1-70h-over-ear-bluetooth-5-4-wireless-headphones-black-14-99?utm_source=rss&utm_content=fp&utm_medium=RSS2": 1798825975
+    "https://slickdeals.net/f/20612346-tozo-ha1-70h-over-ear-bluetooth-5-4-wireless-headphones-black-14-99?utm_source=rss&utm_content=fp&utm_medium=RSS2": 1798825975,
+    "https://cuuvanlong.com/buffet-cuu-van-long-302-cau-giay-chinh-thuc-tro-lai-2/": 1798874797,
+    "https://www.ozbargain.com.au/node/991390": 1798874797,
+    "https://www.ozbargain.com.au/node/991389": 1798874797,
+    "https://www.ozbargain.com.au/node/991387": 1798874797,
+    "https://slickdeals.net/f/20614920-95-resident-evil-6-movie-steelbook-collection-4k-ultra-hd-blu-ray-digital-at-amazon?utm_source=rss&utm_content=fp&utm_medium=RSS2": 1798874797,
+    "https://slickdeals.net/f/20616876-3-count-garnier-micellar-cleansing-reusable-microfiber-eco-pads-5-69-w-s-s-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2": 1798874797,
+    "https://slickdeals.net/f/20617854-2-pack-tonymoly-squishmallows-holiday-lip-gloss-set-7-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2": 1798874797,
+    "https://www.ozbargain.com.au/node/991384": 1798874797,
+    "https://www.ozbargain.com.au/node/991375": 1798874797,
+    "https://education.github.com/experiences/intro_to_copilot": 1798874797,
+    "https://education.github.com/experiences/intro_to_github": 1798874797
   },
   "messages": [
-    {
-      "message_id": 341,
-      "sent_at": 1798702648
-    },
-    {
-      "message_id": 342,
-      "sent_at": 1798702648
-    },
-    {
-      "message_id": 343,
-      "sent_at": 1798702648
-    },
-    {
-      "message_id": 344,
-      "sent_at": 1798702648
-    },
     {
       "message_id": 349,
       "sent_at": 1798738837
@@ -380,6 +366,18 @@
     {
       "message_id": 360,
       "sent_at": 1798825975
+    },
+    {
+      "message_id": 362,
+      "sent_at": 1798874797
+    },
+    {
+      "message_id": 363,
+      "sent_at": 1798874797
+    },
+    {
+      "message_id": 364,
+      "sent_at": 1798874797
     }
   ]
 }
